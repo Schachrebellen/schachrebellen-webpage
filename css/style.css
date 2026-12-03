@@ -24,7 +24,7 @@ body {
 
 .header h1 {
     margin: 0;
-    font-family: "Times New Roman", Times, serif;
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 30px;
 }
 
@@ -158,8 +158,15 @@ h2 {
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
 
     font-family: "Times New Roman", Times, serif;
     font-size: 36px;
     color: #333333;
+}
+
+.photo img {
+    flex-shrink: 0;
+    max-width: auto;
+    max-height: 100%;
 }
