@@ -3,7 +3,7 @@ body {
     margin: 0;
     padding: 12px;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     color: #000000;
 }
 
@@ -25,7 +25,7 @@ body {
 .header h1 {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 30px;
+    font-size: 38px;
 }
 
 .header p {
@@ -118,7 +118,7 @@ h2 {
 }
 
 .small {
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .simple {
